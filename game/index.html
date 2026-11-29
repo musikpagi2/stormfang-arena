@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stormfang Arena — a two-player fighting game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Stormfang Arena: a two-player fighting game"></canvas>
+  <p id="help">
+    <strong>STORMFANG ARENA</strong> — 6 fighters, 3 stages, 12 moves each, best of 3 rounds.
+    P1: A/D move, W jump, S block, F jab, G cross, H roundhouse, R uppercut, V sweep,
+    T dash, Y fireball, U special, I super, B throw.
+    P2: arrows move/jump/block, J jab, K cross, L roundhouse, ; uppercut, , sweep,
+    M dash, N fireball, O special, P super, . throw. Enter: start / rematch. Esc: title.
+  </p>
+</main>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
